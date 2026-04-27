@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Hello Pushpa</h1>
+<p>My first GitHub project</p>
+</body>
+</html>
